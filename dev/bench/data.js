@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796587357175,
+  "lastUpdate": 1796628216593,
   "repoUrl": "https://github.com/PyEllips/pyElli",
   "entries": {
     "Python Benchmark with pytest-benchmark": [
@@ -24835,6 +24835,79 @@ window.BENCHMARK_DATA = {
             "unit": "iter/sec",
             "range": "stddev: 0.00003753587385465357",
             "extra": "mean: 2.3275472000023 msec\nrounds: 10"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "49699333+dependabot[bot]@users.noreply.github.com",
+            "name": "dependabot[bot]",
+            "username": "dependabot[bot]"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "f1042225440f9036dd1304b4868a3d54923f71ae",
+          "message": "Bump filelock from 4.2.1 to 4.3.0 in /docs (#336)",
+          "timestamp": "2026-12-07T08:22:51+01:00",
+          "tree_id": "bf3ee6c9cf735d8522ab84b514290fc72626748b",
+          "url": "https://github.com/PyEllips/pyElli/commit/f1042225440f9036dd1304b4868a3d54923f71ae"
+        },
+        "date": 1796628215414,
+        "tool": "pytest",
+        "benches": [
+          {
+            "name": "tests/benchmark_formula_dispersion.py::test_formula_solver2x2",
+            "value": 148.55862332744852,
+            "unit": "iter/sec",
+            "range": "stddev: 0.00016998105242434672",
+            "extra": "mean: 6.7313493999996865 msec\nrounds: 10"
+          },
+          {
+            "name": "tests/benchmark_formula_dispersion.py::test_formula_solver4x4_expm",
+            "value": 57.99683535628342,
+            "unit": "iter/sec",
+            "range": "stddev: 0.00047645910580884485",
+            "extra": "mean: 17.242320099999375 msec\nrounds: 10"
+          },
+          {
+            "name": "tests/benchmark_propagators_TiO2.py::test_solver4x4_eig",
+            "value": 38.21227917658639,
+            "unit": "iter/sec",
+            "range": "stddev: 0.00030624516176787776",
+            "extra": "mean: 26.169598400001348 msec\nrounds: 10"
+          },
+          {
+            "name": "tests/benchmark_propagators_TiO2.py::test_solver4x4_expm",
+            "value": 34.103576011629414,
+            "unit": "iter/sec",
+            "range": "stddev: 0.004687089579417235",
+            "extra": "mean: 29.322438199999823 msec\nrounds: 10"
+          },
+          {
+            "name": "tests/benchmark_propagators_TiO2.py::test_solver4x4_expm_pytorch",
+            "value": 51.21931366406631,
+            "unit": "iter/sec",
+            "range": "stddev: 0.007703845269815944",
+            "extra": "mean: 19.52388519999957 msec\nrounds: 10"
+          },
+          {
+            "name": "tests/benchmark_propagators_TiO2.py::test_solver4x4_linear",
+            "value": 240.11984861890423,
+            "unit": "iter/sec",
+            "range": "stddev: 0.00018689282193370683",
+            "extra": "mean: 4.164586999998932 msec\nrounds: 10"
+          },
+          {
+            "name": "tests/benchmark_propagators_TiO2.py::test_solver2x2",
+            "value": 285.72781288538687,
+            "unit": "iter/sec",
+            "range": "stddev: 0.00005296340614880061",
+            "extra": "mean: 3.499834299999094 msec\nrounds: 10"
           }
         ]
       }
